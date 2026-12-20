@@ -332,10 +332,10 @@ sections:
   - name: Personal
     icon: fas fa-random
     items:
-    - title: Nutritionix
+    - title: Calorie King
       description: Nutrition Macro Tracking
-      url: https://www.nutritionix.com/
-      icon: https://pb.dashboardicons.com/api/files/community_gallery/efh6l5xv7kjo1li/nutritionix_9uiyleeggp.png
+      url: https://www.calorieking.com/us/en/
+      icon: https://www.calorieking.com/foods-assets/static/common/favicon.ico
       target: newtab
     - title: PageCrawl Price Tracking
       description: Monitor Prices on a website and alert if it drops below a threshold
