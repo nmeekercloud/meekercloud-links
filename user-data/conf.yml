@@ -286,6 +286,11 @@ sections:
       icon: favicon
       url: https://console.aws.amazon.com/polly/home/SynthesizeSpeech
       target: newtab
+    - title: Battery Hub
+      description: View battery levels of your wireless devices from Windows taskbar.
+      icon: favicon
+      url: https://github.com/krisgfx9/Wireless-Device-Battery-Monitor
+      target: newtab  
     - title: FavIcon Tester
       description: Test a URL to verify it has a favicon
       icon: favicon
